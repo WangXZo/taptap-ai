@@ -1,0 +1,15 @@
+# 凭据（Cookie 等同登录态，绝不能进版本库）
+data/taptap-ai-auth.json
+data/
+*.cookie
+*.session
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+
+# 临时文件
+*.tmp
+.tmp/
